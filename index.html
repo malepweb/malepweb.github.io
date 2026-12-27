@@ -2,22 +2,84 @@
 <html lang="hu">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>MALÉP – Kis lépés, nagy lépték</title>
   <style>
     body {
       font-family: sans-serif;
       background-color: #0F2537;
       color: #ffffff;
-      text-align: center;
-      padding: 80px 20px;
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      box-sizing: border-box;
     }
-    h1 { font-size: 48px; margin-bottom: 10px; letter-spacing: 2px; }
-    p { font-size: 20px; color: #0099D8; }
+
+    .container {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      max-width: 800px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .logo {
+      max-width: 240px;
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      background-color: #ffffff; /* ha a képnek fehér háttere van, így szebb a keret */
+      padding: 8px;
+    }
+
+    .text-content {
+      text-align: left;
+    }
+
+    h1 {
+      font-size: 48px;
+      margin: 0 0 10px 0;
+      letter-spacing: 2px;
+    }
+
+    .slogan {
+      font-size: 20px;
+      color: #0099D8;
+      margin: 0;
+    }
+
+    .subtext {
+      color: #ccc;
+      font-size: 16px;
+      margin-top: 25px;
+    }
+
+    /* Telefonon középre igazítva egymás alá */
+    @media (max-width: 600px) {
+      .text-content {
+        text-align: center;
+      }
+      .container {
+        gap: 24px;
+      }
+    }
   </style>
 </head>
 <body>
-  <h1>MALÉP</h1>
-  <p>Kis lépés, nagy lépték.</p>
-  <p style="color: #ccc; font-size: 16px; margin-top: 30px;">Hamarosan indulunk!</p>
+
+  <div class="container">
+    <img src="malep_logo.jpg" alt="MALÉP logó" class="logo">
+    
+    <div class="text-content">
+      <h1>MALÉP</h1>
+      <p class="slogan">Kis lépés, nagy lépték.</p>
+      <p class="subtext">Hamarosan indulunk!</p>
+    </div>
+  </div>
+
 </body>
 </html>
